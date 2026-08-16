@@ -1,0 +1,46 @@
+---
+title: "M06 Revealjs Presentation"
+author: "Bhamini Raghuram Pillai"
+date: "August 16, 2026"
+
+format:
+  revealjs:
+    theme: default
+    slide-number: true
+    embed-resources: true
+    code-fold: true
+    code-tools: true
+
+execute:
+  warning: false
+  message: false
+---
+# Introduction
+
+## Quarto and Revealjs
+
+Revealjs allows me to create web-based presentations using Quarto.
+
+---
+
+# Data Visualization
+
+## Reproducible Chart
+
+```{r}
+
+library(tidyverse)
+
+ggplot(mtcars, aes(x = factor(cyl), y = mpg)) +
+  geom_boxplot() +
+  labs(
+    title = "Miles per Gallon by Number of Cylinders",
+    x = "Number of Cylinders",
+    y = "Miles per Gallon"
+  )
+```
+Reflection
+
+I learned that Revealjs can create interactive, web-based presentation slides directly from Quarto. It also allows R code and reproducible charts to be included in the presentation.
+
+The main advantage is that the presentation can be created using R and Markdown, making the analysis reproducible. Compared with PowerPoint, Revealjs provides better integration with code and data analysis, although PowerPoint offers more traditional design and editing options.
